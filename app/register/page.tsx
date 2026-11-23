@@ -20,7 +20,7 @@ export default function RegisterPage() {
     phone: "",
     password: "",
     confirmPassword: "",
-    agreeToTerms: false,
+    agreeToTerms: true,
   })
 
   const handleSubmit = (e: React.FormEvent) => {

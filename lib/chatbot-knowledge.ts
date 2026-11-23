@@ -22,7 +22,7 @@ export const CONTACT = {
   grievanceEmail: "grievances@investroutecapital.com",
   whatsapp: "919235622204",
   address: "14/827 Indira Nagar, Lucknow, Uttar Pradesh 226016",
-  hours: "Monday - Friday: 9:00 AM - 6:00 PM, Saturday: 9:00 AM - 2:00 PM",
+  hours: "Monday - Friday: 9:00 AM - 6:00 PM, Saturday: 11:00 AM - 5:00 PM",
 }
 
 const contactLinks: ChatLink[] = [

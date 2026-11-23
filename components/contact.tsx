@@ -229,7 +229,7 @@ export function Contact() {
                       <p className="text-sm text-muted-foreground">
                         Monday - Friday: 9:00 AM - 6:00 PM
                         <br />
-                        Saturday: 9:00 AM - 2:00 PM
+                        Saturday: 11:00 AM - 5:00 PM
                       </p>
                     </div>
                   </motion.div>

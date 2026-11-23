@@ -41,7 +41,7 @@ const slides = [
 
 export function Hero() {
   const [currentSlide, setCurrentSlide] = useState(0)
-  const [isAgreed, setIsAgreed] = useState(false)
+  const [isAgreed, setIsAgreed] = useState(true)
   const [isSubmitting, setIsSubmitting] = useState(false)
 
   const [formData, setFormData] = useState({
@@ -54,6 +54,7 @@ export function Hero() {
     if (isSubmitting) return
 
     setIsSubmitting(true)
+    const submitTimer = new Promise<void>((resolve) => setTimeout(resolve, 1000))
 
     try {
       const res = await fetch("/api/investroute", {
@@ -70,6 +71,7 @@ export function Hero() {
       })
 
       const data = await res.json()
+      await submitTimer
 
       if (res.ok) {
         alert("Form submitted successfully ✅")
@@ -80,11 +82,12 @@ export function Hero() {
           phone: "",
         })
 
-        setIsAgreed(false)
+        setIsAgreed(true)
       } else {
         alert(data.error || "Something went wrong ❌")
       }
     } catch (error) {
+      await submitTimer
       console.error(error)
       alert("Server error ❌")
     } finally {
@@ -95,7 +98,7 @@ export function Hero() {
   useEffect(() => {
     const interval = setInterval(() => {
       setCurrentSlide((prev) => (prev + 1) % slides.length)
-    }, 10000)
+    }, 5000)
 
     return () => clearInterval(interval)
   }, [])
