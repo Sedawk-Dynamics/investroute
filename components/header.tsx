@@ -204,23 +204,23 @@ export function Header() {
     >
       <div className="bg-white border-b border-gray-200">
         <div className="w-full mx-auto">
-          <div className="flex items-center justify-between h-[80px] px-4 lg:px-0">
+          <div className="flex items-center justify-between h-[96px] px-2 sm:px-4 xl:px-0">
             {/* LEFT LOGO SECTION - DESKTOP ONLY */}
-            <Link href="/" className="hidden lg:flex items-center z-10">
+            <Link href="/" className="hidden xl:flex shrink-0 items-center px-4 2xl:px-6">
               <Image
                 src="/investroute-logo.png"
                 alt="Investroute"
-                width={500}
-                height={200}
-                className="h-32 w-auto object-contain"
+                width={90}
+                height={90}
+                className="size-[90px] object-contain"
                 priority
               />
             </Link>
 
             {/* RIGHT BLUE SECTION (FULL HEIGHT + WIDTH) - DESKTOP ONLY */}
-            <div className="hidden lg:flex items-center justify-between bg-[#2F4BC1] flex-1 h-full px-8">
+            <div className="hidden xl:flex items-center justify-between bg-[#2F4BC1] flex-1 h-full px-4 2xl:px-8 gap-3">
               {/* NAVIGATION */}
-              <nav className="flex items-center gap-5 h-full">
+              <nav className="flex items-center gap-1 2xl:gap-5 h-full">
                 {navItems.map((item) => (
                   <div
                     key={item.label}
@@ -231,7 +231,7 @@ export function Header() {
                     {item.href ? (
                       <Link
                         href={item.href}
-                        className={`px-3 py-2 text-sm font-semibold rounded-md transition-all duration-300 whitespace-nowrap ${
+                        className={`px-2 2xl:px-3 py-2 text-sm font-semibold rounded-md transition-all duration-300 whitespace-nowrap ${
                           activeNav === item.label ? "text-[#C41E3A] bg-white" : "text-white hover:bg-white/20"
                         }`}
                         onClick={(e) => {
@@ -245,7 +245,7 @@ export function Header() {
                     ) : (
                       <>
                         <div
-                          className={`flex items-center gap-1 px-3 py-2 text-sm font-semibold rounded-md cursor-pointer ${
+                          className={`flex items-center gap-1 px-2 2xl:px-3 py-2 text-sm font-semibold rounded-md cursor-pointer ${
                             activeDropdown === item.label ? "text-[#C41E3A] bg-white" : "text-white hover:bg-white/20"
                           }`}
                         >
@@ -303,7 +303,7 @@ export function Header() {
               {/* RIGHT SIDE BUTTONS */}
               <div className="flex items-center gap-3 h-full">
                 <a href="https://angel-one.onelink.me/Wjgr/vaakmjyn" target="_blank" rel="noreferrer">
-                  <Button className="bg-orange-500 hover:bg-orange-600 px-5 py-2 text-sm font-bold text-white shadow-lg">
+                  <Button className="bg-orange-500 hover:bg-orange-600 px-3 2xl:px-5 py-2 text-sm font-bold text-white shadow-lg">
                     Open an Account
                   </Button>
                 </a>
@@ -313,7 +313,7 @@ export function Header() {
                   target="_blank"
                   rel="noreferrer"
                 >
-                  <Button className="bg-green-600 hover:bg-green-700 px-5 py-2 text-sm font-bold text-white shadow-lg">
+                  <Button className="bg-green-600 hover:bg-green-700 px-3 2xl:px-5 py-2 text-sm font-bold text-white shadow-lg">
                     Mobile App
                   </Button>
                 </a>
@@ -321,7 +321,7 @@ export function Header() {
             </div>
 
             {/* MOBILE MENU SECTION */}
-            <div className="flex items-center justify-between w-full lg:hidden z-10 px-2">
+            <div className="grid grid-cols-[44px_minmax(0,1fr)_44px] items-center w-full xl:hidden z-10">
               <button
                 className="text-[#2F4BC1] p-2 hover:bg-[#2F4BC1]/10 rounded-lg transition-colors flex-shrink-0"
                 onClick={() => {
@@ -333,18 +333,16 @@ export function Header() {
                 {isMobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
               </button>
 
-              <Link href="/" className="flex items-center flex-1 justify-center">
+              <Link href="/" className="flex items-center justify-center px-1">
                 <Image
                   src="/investroute-logo.png"
                   alt="Investroute"
-                  width={600}
-                  height={300}
-                  className="h-28 w-auto object-contain"
+                  width={90}
+                  height={90}
+                  className="size-[90px] object-contain"
                   priority
                 />
               </Link>
-
-              <div className="w-10 flex-shrink-0"></div>
             </div>
           </div>
         </div>
@@ -359,7 +357,7 @@ export function Header() {
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               transition={{ duration: 0.3 }}
-              className="fixed inset-0 bg-black/50 z-40 lg:hidden"
+              className="fixed inset-x-0 top-[96px] bottom-0 bg-black/50 z-40 xl:hidden"
               onClick={() => setIsMobileMenuOpen(false)}
             />
 
@@ -369,7 +367,7 @@ export function Header() {
               animate={{ x: 0 }}
               exit={{ x: "100%" }}
               transition={{ type: "spring", damping: 25, stiffness: 200 }}
-              className="fixed top-[80px] right-0 bottom-0 w-[85%] max-w-md bg-white shadow-2xl z-50 lg:hidden overflow-y-auto"
+              className="fixed top-[96px] right-0 bottom-0 w-[85%] max-w-md bg-white shadow-2xl z-50 xl:hidden overflow-y-auto"
             >
               <nav className="flex flex-col p-6 space-y-2">
                 {navItems.map((item) => (

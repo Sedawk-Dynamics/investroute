@@ -66,9 +66,9 @@ export function AppDownloadPopup() {
             <Image
               src="/investroute-logo.png"
               alt="Investroute"
-              width={600}
-              height={300}
-              className="mx-auto -my-6 h-28 w-auto object-contain"
+              width={256}
+              height={256}
+              className="mx-auto h-24 w-auto object-contain"
             />
 
             <h2 id="app-popup-title" className="mt-2 text-center text-2xl font-extrabold text-slate-900">

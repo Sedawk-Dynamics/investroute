@@ -19,8 +19,8 @@ export function Footer() {
             <Image
               src="/investroute-logo.png"
               alt="Investroute - Ek Rista Vishwas Ka"
-              width={1400}
-              height={600}
+              width={256}
+              height={256}
               className="h-40 lg:h-48 w-auto mb-6 object-contain"
               priority
             />
@@ -113,6 +113,11 @@ export function Footer() {
                   className="hover:text-secondary transition-colors cursor-pointer"
                 >
                   Uttar Pradesh 226016
+                </a>
+              </li>
+              <li>
+                <a href="tel:9794550424" className="hover:text-secondary transition-colors">
+                  Phone: 9794550424
                 </a>
               </li>
               <li>

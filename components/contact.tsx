@@ -199,8 +199,8 @@ export function Contact() {
                     </div>
                     <div>
                       <h3 className="font-semibold mb-1">Phone</h3>
+                      <p className="text-sm text-muted-foreground">9794550424</p>
                       <p className="text-sm text-muted-foreground">8353922204</p>
-                      <p className="text-sm text-muted-foreground">9151722204</p>
                     </div>
                     <div>
                       <h3 className="font-semibold mb-1">Landline</h3>

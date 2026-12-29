@@ -54,7 +54,7 @@ export default function RegisterPage() {
         <div className="bg-white rounded-3xl shadow-xl p-8 lg:p-10">
           {/* Logo */}
           <div className="flex justify-center mb-8">
-            <Image src="/investroute-logo.png" alt="Investroute" width={180} height={60} className="h-16 w-auto" />
+            <Image src="/investroute-logo.png" alt="Investroute" width={256} height={256} className="h-16 w-auto" />
           </div>
 
           <h1 className="text-3xl font-bold text-center mb-2">Create Account</h1>

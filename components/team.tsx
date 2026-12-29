@@ -15,7 +15,7 @@ const team = [
   {
     name: "Kanak Pandey",
     role: "Manager - Strategy & Planning",
-    phone: "9151722204",
+    phone: "9794550424",
     image: "/professional-female-manager-portrait.jpg",
   },
   {

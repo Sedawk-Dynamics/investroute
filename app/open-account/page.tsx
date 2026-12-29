@@ -89,8 +89,8 @@ export default function OpenAccountPage() {
             <Image
               src="/investroute-logo.png"
               alt="Investroute"
-              width={180}
-              height={60}
+              width={256}
+              height={256}
               className="h-14 w-auto"
               priority
             />

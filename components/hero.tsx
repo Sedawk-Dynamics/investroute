@@ -122,7 +122,7 @@ export function Hero() {
   return (
     <section
       id="hero"
-      className="relative min-h-screen flex items-center justify-center bg-gradient-to-br from-background via-muted/20 to-secondary/5 pt-24 md:pt-20 pb-8 md:pb-12 px-4 sm:px-6"
+      className="relative min-h-screen flex items-center justify-center bg-gradient-to-br from-background via-muted/20 to-secondary/5 pt-24 pb-8 md:pb-12 px-4 sm:px-6"
     >
       <div className="container mx-auto px-0 sm:px-4 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-[65%_35%] gap-6 lg:gap-8 max-w-[1400px] mx-auto">
