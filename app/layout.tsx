@@ -4,6 +4,7 @@ import { Inter } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
 import { WhatsAppFloat } from "@/components/whatsapp-float"
 import { Chatbot } from "@/components/chatbot"
+import { FestivalPopup } from "@/components/festival-popup"
 import "./globals.css"
 
 const inter = Inter({
@@ -28,6 +29,7 @@ export default function RootLayout({
     <html lang="en" className="scroll-smooth">
       <body className={`${inter.className} antialiased`}>
         {children}
+        <FestivalPopup />
         <Chatbot />
         <WhatsAppFloat />
         <Analytics />

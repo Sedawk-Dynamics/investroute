@@ -1,0 +1,57 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgb(1 10 25 / 72%);
+  backdrop-filter: blur(8px);
+  animation: fade 350ms ease-out;
+}
+
+.card {
+  position: fixed;
+  z-index: 1001;
+  top: 50%;
+  left: 50%;
+  translate: -50% -50%;
+  width: min(560px, 92vw, 88dvh);
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 22px;
+  background: #041024;
+  box-shadow: 0 0 0 1px #fdd89599, 0 24px 90px #000a, 0 0 56px #ffc36126;
+  animation: reveal 720ms cubic-bezier(.18,.85,.25,1.12) both;
+}
+
+.card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(112deg, transparent 38%, #ffedbd33 50%, transparent 62%);
+  animation: gleam 1400ms 450ms ease-in-out both;
+}
+
+.card[data-state="closed"], .backdrop[data-state="closed"] {
+  animation: dismiss 220ms ease-in both;
+}
+
+@keyframes fade {
+  from { opacity: 0; }
+}
+@keyframes reveal {
+  from { opacity: 0; transform: perspective(900px) translateY(36px) rotateX(10deg) scale(.84); }
+  65% { opacity: 1; }
+  to { transform: none; }
+}
+@keyframes gleam {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(100%); }
+}
+@keyframes dismiss {
+  to { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card, .backdrop { animation: none !important; }
+  .card::after { display: none; }
+}
